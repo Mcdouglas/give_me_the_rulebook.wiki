@@ -1,7 +1,7 @@
 Welcome to the give_me_the_rulebook wiki!
 
 Se déplacer dans le répertoire du projet
-`cd /d/Julien/give_me_the_rulebook`
+`cd /d/JULIEN/give_me_the_rulebook/give_me_the_rulebook`
 
 lance le serveur et l'ouvre dans un navigateur
 `ng serve --open`
