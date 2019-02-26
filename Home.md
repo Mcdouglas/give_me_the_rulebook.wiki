@@ -14,3 +14,5 @@ créer un nouveau composant
 créer un service
 `ng generate service <nom_service>`
 
+Doc bonne pratique SASS (SCSS)
+https://sass-guidelin.es/fr/
