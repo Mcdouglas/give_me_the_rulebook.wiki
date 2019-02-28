@@ -16,3 +16,6 @@ créer un service
 
 Doc bonne pratique SASS (SCSS)
 https://sass-guidelin.es/fr/
+
+Atomic design
+http://atomicdesign.bradfrost.com/chapter-2/
